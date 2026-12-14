@@ -10,8 +10,9 @@
 
 ## 兼容范围
 
-- 适配 NewPipe **0.29.3**。本地版已在 Pixel 5、Android 13、Vector 2.2 上验证关闭系统自动旋转后横屏自动全屏。
-- 公开版 **1.3**（versionCode **4**）使用包名 `io.github.wuhua0871.newpipelandscape`。最低安装版本为 Android 9，使用 Xposed API 82。其他设备和 NewPipe 版本尚未验证。
+- 已在0.29.3版本上实测通过。
+- 实测环境为 Pixel 5、Android 13、Vector 2.2。
+- 最低安装版本为 Android 9，使用 Xposed API 82。
 - 模块无独立桌面入口，不申请联网权限，不修改系统自动旋转开关。
 
 ## 作者与反馈
