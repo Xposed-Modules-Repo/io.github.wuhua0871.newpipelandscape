@@ -4,7 +4,7 @@
 
 ## 安装和使用
 
-1. 下载并安装 `NewPipeLandscape-1.3.apk`。如果已使用本地版，请先停用旧模块，避免重复加载。
+1. 下载并安装 `NewPipeLandscape-1.4.apk`。如果已使用本地版，请先停用旧模块，避免重复加载。
 2. 在 LSPosed 或 Vector 中启用「NewPipe 横屏全屏」，作用域只勾选 NewPipe（`org.schabi.newpipe`）。
 3. 在系统应用信息中强行停止 NewPipe，再重新打开。播放视频时，将手机横放即可。
 
